@@ -1,18 +1,96 @@
-# 💫 About Me:
-Independent game studio. Building immersive worlds, original gameplay and experimental technologies.<br><br>Worlds worth exploring. Stories worth playing.
 
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/MDMQ38u44k) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/playtickedo) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/tickendo-interactives) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/playtickendo) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@playtickendo) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aagamjain754@outlook.in) 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=09090B&height=180&section=header&text=TICKENDO%20INTERACTIVES&fontSize=36&fontColor=FFC700&animation=fadeIn" width="100%" />
 
-# 💻 Tech Stack:
-![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white&style=for-the-badge)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=playtickendo&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=playtickendo&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=playtickendo&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Worlds worth exploring. Stories worth playing.
+
+**Independent Game Studio · India**
+
+[![X](https://img.shields.io/badge/X-09090B?style=for-the-badge&logo=x&logoColor=white)](https://x.com/playtickendo)
+[![YouTube](https://img.shields.io/badge/YouTube-09090B?style=for-the-badge&logo=youtube&logoColor=FFC700)](https://youtube.com/@playtickendo)
+[![Discord](https://img.shields.io/badge/Discord-09090B?style=for-the-badge&logo=discord&logoColor=FFC700)](https://discord.gg/MDMQ38u44k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-09090B?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/company/tickendo-interactives/)
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=playtickendo&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Beyond the ordinary.
+
+Tickendo Interactives is an independent game studio 
+exploring the intersection of immersive worlds, 
+interactive storytelling and game technology.
+
+We believe games should be more than something 
+you play. They should be experiences you remember.
+
+## 01 / Game Development
+
+Our focus is on building original gaming experiences 
+with distinctive visual identities, responsive gameplay 
+and meaningful player interaction.
+
+- Immersive environments
+- Physics-driven gameplay
+- Browser-based gaming
+- Intelligent gameplay systems
+- Cinematic experiences
+
+## 02 / Tickendo Labs
+
+An experimental space for exploring what games could become.
+
+| Research Area | Focus |
+| :--- | :--- |
+| Game Physics | Responsive and believable interactions |
+| Game Intelligence | Adaptive gameplay systems |
+| World Generation | Dynamic interactive environments |
+| Rendering | Performance-driven visual experiences |
+| Prototyping | Testing unconventional game mechanics |
+
+## 03 / Technology
+
+Our current development direction is focused on 
+accessible, high-performance web gaming.
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-09090B?style=for-the-badge&logo=html5&logoColor=FFC700)
+![JavaScript](https://img.shields.io/badge/JavaScript-09090B?style=for-the-badge&logo=javascript&logoColor=FFC700)
+![CSS3](https://img.shields.io/badge/CSS3-09090B?style=for-the-badge&logo=css3&logoColor=FFC700)
+![Git](https://img.shields.io/badge/Git-09090B?style=for-the-badge&logo=git&logoColor=FFC700)
+![GitHub](https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=FFC700)
+
+</div>
+
+## 04 / In Development
+
+**PROJECT 001**
+
+Our first original gaming experience.
+
+![Status](https://img.shields.io/badge/STATUS-EARLY_DEVELOPMENT-FFC700?style=flat-square&labelColor=09090B)
+
+More details will be revealed as development progresses.
+
+---
+
+<div align="center">
+
+### Every world begins with an idea.
+
+Follow our journey from the first experiment 
+to the first playable experience.
+
+[Join the community](https://discord.gg/MDMQ38u44k)
+
+<br>
+
+**TICKENDO INTERACTIVES**
+
+*Founded in December 2025 · Delhi, India*
+
+© 2026 Tickendo Interactives.
+
+</div>
